@@ -26,34 +26,17 @@ Use the package directory to choose a tool for your task. Use metapip to set up 
 
 ## Packages
 
-### Data pipeline
-
-<div class="pip-directory">
-<div class="pip-card" style="--card-color:#096054"><img src="hex/pipaux.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipaux/">pipaux</a></h3><p>Manage auxiliary data by release.</p></div>
-<div class="pip-card" style="--card-color:#365831"><img src="hex/pipdata.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipdata/">pipdata</a></h3><p>Prepare survey data for PIP.</p></div>
-<div class="pip-card" style="--card-color:#24577A"><img src="hex/pipload.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipload/">pipload</a></h3><p>Find and load PIP data in R.</p></div>
-<div class="pip-card" style="--card-color:#503C73"><img src="hex/pipfun.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipfun/">pipfun</a></h3><p>Use the shared PIP workflow tools.</p></div>
-</div>
-
-### Estimation
-
-<div class="pip-directory">
-<div class="pip-card" style="--card-color:#19385B"><img src="hex/wbpip.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/wbpip/">wbpip</a></h3><p>Poverty and inequality methods in R.</p></div>
-<div class="pip-card" style="--card-color:#674273"><img src="hex/pipster.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipster/">pipster</a></h3><p>Estimate indicators from grouped data.</p></div>
-</div>
-
-### Serving and testing
-
-<div class="pip-directory">
-<div class="pip-card" style="--card-color:#075675"><img src="hex/pipapi.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipapi/">pipapi</a></h3><p>Work with the computations behind the PIP API.</p></div>
-<div class="pip-card" style="--card-color:#7A3B48"><img src="hex/pipfaker.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipfaker/">pipfaker</a></h3><p>In progress. Synthetic fixtures for isolated testing.</p></div>
-</div>
-
-### Project coordination
-
-<div class="pip-directory">
-<div class="pip-card" style="--card-color:#2C4568"><img src="hex/pipsystem.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipsystem/">pipsystem</a></h3><p>Understand and coordinate the PIP pipeline.</p></div>
-</div>
+<ul class="pip-directory" role="list">
+<li class="pip-card" id="data-pipeline" style="--card-color:#096054"><img src="hex/pipaux.svg" alt="" width="42"><div><p class="pip-card-category">Data pipeline</p><h3><a href="https://pip-technical-team.github.io/pipaux/">pipaux</a></h3><p>Manage auxiliary data by release.</p></div></li>
+<li class="pip-card" style="--card-color:#365831"><img src="hex/pipdata.svg" alt="" width="42"><div><p class="pip-card-category">Data pipeline</p><h3><a href="https://pip-technical-team.github.io/pipdata/">pipdata</a></h3><p>Prepare survey data for PIP.</p></div></li>
+<li class="pip-card" style="--card-color:#24577A"><img src="hex/pipload.svg" alt="" width="42"><div><p class="pip-card-category">Data pipeline</p><h3><a href="https://pip-technical-team.github.io/pipload/">pipload</a></h3><p>Find and load PIP data in R.</p></div></li>
+<li class="pip-card" style="--card-color:#503C73"><img src="hex/pipfun.svg" alt="" width="42"><div><p class="pip-card-category">Data pipeline</p><h3><a href="https://pip-technical-team.github.io/pipfun/">pipfun</a></h3><p>Use the shared PIP workflow tools.</p></div></li>
+<li class="pip-card" id="estimation" style="--card-color:#19385B"><img src="hex/wbpip.svg" alt="" width="42"><div><p class="pip-card-category">Estimation</p><h3><a href="https://pip-technical-team.github.io/wbpip/">wbpip</a></h3><p>Poverty and inequality methods in R.</p></div></li>
+<li class="pip-card" style="--card-color:#674273"><img src="hex/pipster.svg" alt="" width="42"><div><p class="pip-card-category">Estimation</p><h3><a href="https://pip-technical-team.github.io/pipster/">pipster</a></h3><p>Estimate indicators from grouped data.</p></div></li>
+<li class="pip-card" id="serving-and-testing" style="--card-color:#075675"><img src="hex/pipapi.svg" alt="" width="42"><div><p class="pip-card-category">Serving</p><h3><a href="https://pip-technical-team.github.io/pipapi/">pipapi</a></h3><p>Work with the computations behind the PIP API.</p></div></li>
+<li class="pip-card" style="--card-color:#7A3B48"><img src="hex/pipfaker.svg" alt="" width="42"><div><p class="pip-card-category">Testing</p><h3><a href="https://pip-technical-team.github.io/pipfaker/">pipfaker</a></h3><p><strong>In progress.</strong> Synthetic fixtures for isolated testing.</p></div></li>
+<li class="pip-card" id="project-coordination" style="--card-color:#2C4568"><img src="hex/pipsystem.svg" alt="" width="42"><div><p class="pip-card-category">Project coordination</p><h3><a href="https://pip-technical-team.github.io/pipsystem/">pipsystem</a></h3><p>Understand and coordinate the PIP pipeline.</p></div></li>
+</ul>
 
 ## Installation
 
