@@ -6,6 +6,8 @@
 
 - **Ronak Shah**. Author.
 
+- **Diana Carolina Garcia Rojas**. Contributor.
+
 - **World Bank**. Copyright holder.
 
 ## Citation
