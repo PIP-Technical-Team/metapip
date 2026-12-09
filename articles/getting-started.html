@@ -117,13 +117,21 @@ fields.</p>
 <div class="section level2">
 <h2 id="step-3-initialise-the-ecosystem">Step 3: Initialise the Ecosystem<a class="anchor" aria-label="anchor" href="#step-3-initialise-the-ecosystem"></a>
 </h2>
+<p>Start with a fresh project library. If <code>pipload</code> reports a
+missing GitHub dependency, <a href="https://pip-technical-team.github.io/pipload/#installation" class="external-link">install
+pipload and its prerequisites</a> in the same library, then retry the
+setup. For a project using exact team pins, consult the <a href="lockfile-workflow.html">lockfile workflow</a> before choosing
+dependency revisions.</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="../reference/init_metapip.html">init_metapip</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="../reference/init_metapip.html">init_metapip</a></span><span class="op">(</span>exclude <span class="op">=</span> <span class="st">"pipfaker"</span><span class="op">)</span></span></code></pre></div>
+<p>This skips installing <a href="https://pip-technical-team.github.io/pipfaker/" class="external-link">pipfaker</a> while
+its integration is in progress. If you already installed pipfaker
+elsewhere, the attach step can still load it.</p>
 <p>This will:</p>
 <ol style="list-style-type: decimal">
-<li>Check for a <code>PIP_LOCK.csv</code> lockfile.</li>
-<li>If found, install each package at its recorded SHA.</li>
-<li>If not found, install from each package’s configured branch
+<li>Check for the bundled <code>PIP_LOCK.csv</code> lockfile.</li>
+<li>If found, install the selected packages at their recorded SHAs.</li>
+<li>Otherwise, install from each selected package’s configured branch
 HEAD.</li>
 <li>Attach all installed packages (like <code><a href="https://rdrr.io/r/base/library.html" class="external-link">library()</a></code> for each
 one).</li>
@@ -158,7 +166,7 @@ one).</li>
 </h2>
 <p>To check for and install updates:</p>
 <div class="sourceCode" id="cb11"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu"><a href="../reference/init_metapip.html">update_pip_packages</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+<code class="sourceCode R"><span><span class="fu"><a href="../reference/init_metapip.html">update_pip_packages</a></span><span class="op">(</span>exclude <span class="op">=</span> <span class="st">"pipfaker"</span><span class="op">)</span></span></code></pre></div>
 <p>This compares your local installation against each package’s branch
 HEAD, installs any outdated packages, and refreshes the lock
 manifest.</p>
@@ -196,8 +204,8 @@ manifest.</p>
 </tr></thead>
 <tbody>
 <tr class="odd">
-<td>Install all packages</td>
-<td><code><a href="../reference/init_metapip.html">init_metapip()</a></code></td>
+<td>Install the working set</td>
+<td><code>init_metapip(exclude = "pipfaker")</code></td>
 </tr>
 <tr class="even">
 <td>Install one package</td>
@@ -217,7 +225,7 @@ manifest.</p>
 </tr>
 <tr class="even">
 <td>Check for updates</td>
-<td><code><a href="../reference/init_metapip.html">update_pip_packages()</a></code></td>
+<td><code>update_pip_packages(exclude = "pipfaker")</code></td>
 </tr>
 <tr class="odd">
 <td>Snapshot for team reproducibility</td>

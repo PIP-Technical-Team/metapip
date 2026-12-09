@@ -2,6 +2,9 @@
 
 ## metapip (development version)
 
+- Added a linked ecosystem map and a catalog of published documentation.
+  The setup guide skips experimental pipfaker.
+
 - The documentation homepage now includes a task-based PIP ecosystem
   directory.
 

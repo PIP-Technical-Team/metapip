@@ -56,16 +56,30 @@ fields.
 
 ## Step 3: Initialise the Ecosystem
 
+Start with a fresh project library. If `pipload` reports a missing
+GitHub dependency, [install pipload and its
+prerequisites](https://pip-technical-team.github.io/pipload/#installation)
+in the same library, then retry the setup. For a project using exact
+team pins, consult the [lockfile
+workflow](https://pip-technical-team.github.io/metapip/articles/lockfile-workflow.md)
+before choosing dependency revisions.
+
 ``` r
 
-init_metapip()
+init_metapip(exclude = "pipfaker")
 ```
+
+This skips installing
+[pipfaker](https://pip-technical-team.github.io/pipfaker/) while its
+integration is in progress. If you already installed pipfaker elsewhere,
+the attach step can still load it.
 
 This will:
 
-1.  Check for a `PIP_LOCK.csv` lockfile.
-2.  If found, install each package at its recorded SHA.
-3.  If not found, install from each package’s configured branch HEAD.
+1.  Check for the bundled `PIP_LOCK.csv` lockfile.
+2.  If found, install the selected packages at their recorded SHAs.
+3.  Otherwise, install from each selected package’s configured branch
+    HEAD.
 4.  Attach all installed packages (like
     [`library()`](https://rdrr.io/r/base/library.html) for each one).
 
@@ -115,7 +129,7 @@ To check for and install updates:
 
 ``` r
 
-update_pip_packages()
+update_pip_packages(exclude = "pipfaker")
 ```
 
 This compares your local installation against each package’s branch
@@ -153,12 +167,12 @@ set_default_branch("DEV")
 
 | Task | Function(s) |
 |----|----|
-| Install all packages | [`init_metapip()`](https://pip-technical-team.github.io/metapip/reference/init_metapip.md) |
+| Install the working set | `init_metapip(exclude = "pipfaker")` |
 | Install one package | `install_branch("wbpip", "DEV")` |
 | List branches | `get_branches("pipr")` |
 | See latest commits | `get_branch_info("pipr", "DEV")` |
 | Overview all packages | [`core_metadata()`](https://pip-technical-team.github.io/metapip/reference/core_metadata.md) |
-| Check for updates | [`update_pip_packages()`](https://pip-technical-team.github.io/metapip/reference/init_metapip.md) |
+| Check for updates | `update_pip_packages(exclude = "pipfaker")` |
 | Snapshot for team reproducibility | [`pip_snapshot()`](https://pip-technical-team.github.io/metapip/reference/pip_snapshot.md) |
 | Validate credentials | `check_github_token() |> print()` |
 

@@ -9,6 +9,10 @@ preparing surveys, estimating indicators and serving results.
 
 ![](hex/metapip.svg)![](hex/pipdata.svg)![](hex/pipaux.svg)![](hex/pipload.svg)![](hex/pipapi.svg)![](hex/wbpip.svg)![](hex/pipster.svg)![](hex/pipfaker.svg)![](hex/pipfun.svg)![](hex/pipsystem.svg)
 
+Use the package directory to choose a tool for your task. Use metapip to
+set up the R environment and record the versions your project uses. A
+team lockfile lets colleagues install the same commits.
+
 ## Packages
 
 ### Data pipeline
@@ -63,7 +67,7 @@ Work with the computations behind the PIP API.
 
 ### [pipfaker](https://pip-technical-team.github.io/pipfaker/)
 
-Generate synthetic PIP test data.
+In progress. Synthetic fixtures for isolated testing.
 
 ### Project coordination
 
@@ -75,21 +79,21 @@ Understand and coordinate the PIP pipeline.
 
 ## Installation
 
-Install the manager from GitHub, then initialize the core packages.
+Install the manager from GitHub. For a fresh setup, read the getting
+started guide for GitHub credentials and dependency setup.
 
 ``` r
 
-remotes::install_github("PIP-Technical-Team/metapip")
+if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
+remotes::install_github("PIP-Technical-Team/metapip@master")
 library(metapip)
-init_metapip()
+init_metapip(exclude = "pipfaker")
 ```
 
-Use
-[`pip_snapshot()`](https://pip-technical-team.github.io/metapip/reference/pip_snapshot.md)
-to write the installed commit SHAs to `PIP_LOCK.csv`. With that lockfile
-in the project,
-[`init_metapip()`](https://pip-technical-team.github.io/metapip/reference/init_metapip.md)
-installs the recorded versions.
+The setup skips pipfaker while its integration is in progress. By
+default, metapip reads the package’s bundled `PIP_LOCK.csv` and installs
+its recorded commits. Use the lockfile guide to see how the team
+maintains those pins.
 
 [Getting
 started](https://pip-technical-team.github.io/metapip/articles/getting-started.md)
@@ -97,6 +101,59 @@ started](https://pip-technical-team.github.io/metapip/articles/getting-started.m
 workflow](https://pip-technical-team.github.io/metapip/articles/lockfile-workflow.md)
 · [Function
 reference](https://pip-technical-team.github.io/metapip/reference/index.md)
+
+## Where it fits
+
+metapip manages the R environment across the ecosystem. The packages
+below own the data, estimation and serving stages.
+
+**From inputs to indicators** · Prepare data → Estimate indicators →
+Serve results
+
+### Prepare
+
+- [pipaux](https://pip-technical-team.github.io/pipaux/)
+- [pipdata](https://pip-technical-team.github.io/pipdata/)
+- [pipload](https://pip-technical-team.github.io/pipload/)
+
+### Estimate
+
+- [wbpip](https://pip-technical-team.github.io/wbpip/)
+- [pipster](https://pip-technical-team.github.io/pipster/)
+
+### Serve
+
+- [pipapi](https://pip-technical-team.github.io/pipapi/)
+
+### Set up and coordinate
+
+- [metapip](https://pip-technical-team.github.io/metapip/)
+- [pipfun](https://pip-technical-team.github.io/pipfun/)
+- [pipsystem](https://pip-technical-team.github.io/pipsystem/)
+
+### Test separately
+
+- [pipfaker (in
+  progress)](https://pip-technical-team.github.io/pipfaker/)
+
+## Documentation updates
+
+GitHub Actions rebuilds each package’s site after pushes to its
+publishing branch. This hub checks what has been published on a six-hour
+schedule. Package guides and references remain on their package sites.
+
+| Site | Docs built (UTC) |
+|----|----|
+| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-09 15:28 |
+| [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 02:10 |
+| [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 02:07 |
+| [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 02:09 |
+| [wbpip](https://pip-technical-team.github.io/wbpip/) | 2026-12-09 02:03 |
+| [pipster](https://pip-technical-team.github.io/pipster/) | 2026-12-09 15:28 |
+| [pipapi](https://pip-technical-team.github.io/pipapi/) | 2026-12-09 02:10 |
+| [pipfun](https://pip-technical-team.github.io/pipfun/) | 2026-12-09 02:08 |
+| [pipsystem](https://pip-technical-team.github.io/pipsystem/) | 2026-12-09 15:26 |
+| [pipfaker (in progress)](https://pip-technical-team.github.io/pipfaker/) | 2026-12-09 15:28 |
 
 # Package index
 
