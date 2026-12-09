@@ -1,3 +1,7 @@
+# metapip (development version)
+
+* The documentation homepage now includes a task-based PIP ecosystem directory.
+
 # metapip 0.1.1
 
 ## Bug Fixes

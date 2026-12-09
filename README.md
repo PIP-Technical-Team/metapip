@@ -1,6 +1,6 @@
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# metapip <img src="man/figures/logo.png" align="right" height="139" />
+# metapip <img src="man/figures/logo.svg" align="right" width="104" alt="" />
 
 <!-- badges: start -->
 
