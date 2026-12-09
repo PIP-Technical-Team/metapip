@@ -7,6 +7,8 @@ on:
     branches: [master]
   release:
     types: [published]
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
 
 name: pkgdown
@@ -34,6 +36,9 @@ jobs:
         with:
           extra-packages: any::pkgdown, local::.
           needs: website
+
+      - name: Add published build dates to the ecosystem catalog
+        run: python3 .github/scripts/docs_catalog.py
 
       - name: Build site
         run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
