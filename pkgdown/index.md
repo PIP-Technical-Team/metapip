@@ -1,5 +1,7 @@
 <div class="pip-hero pip-hub"><div><p class="pip-kicker">Poverty and Inequality Platform</p><h1>The PIP R ecosystem</h1><p class="pip-intro">Set up the PIP packages with <strong>metapip</strong>, then find the tools for preparing surveys, estimating indicators and serving results.</p><div class="pip-actions"><a href="#installation">Install metapip</a><a href="#packages">Browse packages</a></div></div><div class="pip-orbit" aria-hidden="true"><img src="hex/metapip.svg" style="--x:50%;--y:50%;--w:36%" alt=""><img src="hex/pipdata.svg" style="--x:50%;--y:8%;--w:15%" alt=""><img src="hex/pipaux.svg" style="--x:76%;--y:18%;--w:14%" alt=""><img src="hex/pipload.svg" style="--x:91%;--y:43%;--w:14%" alt=""><img src="hex/pipapi.svg" style="--x:86%;--y:72%;--w:14%" alt=""><img src="hex/wbpip.svg" style="--x:66%;--y:90%;--w:15%" alt=""><img src="hex/pipster.svg" style="--x:33%;--y:90%;--w:14%" alt=""><img src="hex/pipfaker.svg" style="--x:13%;--y:72%;--w:14%" alt=""><img src="hex/pipfun.svg" style="--x:9%;--y:43%;--w:14%" alt=""><img src="hex/pipsystem.svg" style="--x:25%;--y:18%;--w:14%" alt=""></div></div>
 
+Use the package directory to choose a tool for your task. Use metapip to set up the R environment and record the versions your project uses. A team lockfile lets colleagues install the same commits.
+
 ## Packages
 
 ### Data pipeline
@@ -22,7 +24,7 @@
 
 <div class="pip-directory">
 <div class="pip-card" style="--card-color:#075675"><img src="hex/pipapi.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipapi/">pipapi</a></h3><p>Work with the computations behind the PIP API.</p></div>
-<div class="pip-card" style="--card-color:#7A3B48"><img src="hex/pipfaker.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipfaker/">pipfaker</a></h3><p>Generate synthetic PIP test data.</p></div>
+<div class="pip-card" style="--card-color:#7A3B48"><img src="hex/pipfaker.svg" alt="" width="47"><h3><a href="https://pip-technical-team.github.io/pipfaker/">pipfaker</a></h3><p>In progress. Synthetic fixtures for isolated testing.</p></div>
 </div>
 
 ### Project coordination
@@ -33,14 +35,36 @@
 
 ## Installation
 
-Install the manager from GitHub, then initialize the core packages.
+Install the manager from GitHub. For a fresh setup, read the getting started guide for GitHub credentials and dependency setup.
 
 ```r
-remotes::install_github("PIP-Technical-Team/metapip")
+if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes")
+remotes::install_github("PIP-Technical-Team/metapip@master")
 library(metapip)
-init_metapip()
+init_metapip(exclude = "pipfaker")
 ```
 
-Use `pip_snapshot()` to write the installed commit SHAs to `PIP_LOCK.csv`. With that lockfile in the project, `init_metapip()` installs the recorded versions.
+The setup skips pipfaker while its integration is in progress. By default, metapip reads the package’s bundled `PIP_LOCK.csv` and installs its recorded commits. Use the lockfile guide to see how the team maintains those pins.
 
 [Getting started](articles/getting-started.html) · [Lockfile workflow](articles/lockfile-workflow.html) · [Function reference](reference/index.html)
+
+## Where it fits
+
+metapip manages the R environment across the ecosystem. The packages below own the data, estimation and serving stages.
+
+<nav class="pip-map" aria-label="PIP ecosystem map">
+<p class="pip-map-flow"><strong>From inputs to indicators</strong> · Prepare data → Estimate indicators → Serve results</p>
+<div class="pip-stages">
+<section><h3>Prepare</h3><ul><li><a href="https://pip-technical-team.github.io/pipaux/">pipaux</a></li><li><a href="https://pip-technical-team.github.io/pipdata/">pipdata</a></li><li><a href="https://pip-technical-team.github.io/pipload/">pipload</a></li></ul></section>
+<section><h3>Estimate</h3><ul><li><a href="https://pip-technical-team.github.io/wbpip/">wbpip</a></li><li><a href="https://pip-technical-team.github.io/pipster/">pipster</a></li></ul></section>
+<section><h3>Serve</h3><ul><li><a href="https://pip-technical-team.github.io/pipapi/">pipapi</a></li></ul></section>
+<section><h3>Set up and coordinate</h3><ul><li><a href="https://pip-technical-team.github.io/metapip/" aria-current="page">metapip</a></li><li><a href="https://pip-technical-team.github.io/pipfun/">pipfun</a></li><li><a href="https://pip-technical-team.github.io/pipsystem/">pipsystem</a></li></ul></section>
+<section><h3>Test separately</h3><ul><li><a href="https://pip-technical-team.github.io/pipfaker/">pipfaker (in progress)</a></li></ul></section>
+</div>
+</nav>
+
+## Documentation updates
+
+GitHub Actions rebuilds each package’s site after pushes to its publishing branch. This hub checks what has been published on a six-hour schedule. Package guides and references remain on their package sites.
+
+<!-- PIP_DOCS_CATALOG -->

@@ -54,8 +54,8 @@ library(metapip)
 # 1. Verify GitHub credentials (recommended for rate limits)
 check_github_token() |> print()
 
-# 2. Install and attach all core packages
-init_metapip()
+# 2. Set up the working packages while pipfaker integration is in progress
+init_metapip(exclude = "pipfaker")
 
 # 3. Snapshot the current state for team reproducibility
 pip_snapshot()
