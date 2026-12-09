@@ -1,5 +1,7 @@
 # metapip (development version)
 
+* Updated package credit and standardized the MIT license files.
+
 - Added a linked ecosystem map and a catalog of published documentation. The setup guide skips experimental pipfaker.
 
 * The documentation homepage now includes a task-based PIP ecosystem directory.

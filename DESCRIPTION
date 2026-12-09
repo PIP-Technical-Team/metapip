@@ -2,21 +2,22 @@ Package: metapip
 Type: Package
 Title: Easily Install, Load, and manage PIP Packages
 Version: 0.1.1
-Authors@R:
-    c(person(given = "R.Andrés",
-             family = "Castañeda",
-             role = c("aut", "cre"),
-            email = "acastanedaa@worldbank.org"),
-       person(given = "Ronak",
-            family = "Shah",
-            role =  "aut",
-            email = "shahronak47@yahoo.in"),      
-      person(given = "World Bank",
-            role = "cph")      
-  )
+Authors@R: c(
+    person(given = "R.Andrés",
+           family = "Castañeda",
+           role = c("aut", "cre"),
+           email = "acastanedaa@worldbank.org"),
+    person(given = "Ronak",
+           family = "Shah",
+           role =  "aut",
+           email = "shahronak47@yahoo.in"),
+    person("Diana Carolina", "Garcia Rojas", role = "ctb"),
+    person(given = "World Bank",
+           role = "cph")
+    )
 Description: This package helps you to install latest branch from PIP packages, get information about the packages and many more things. 
     All of this is enabled via Github API.
-License: MIT
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 URL: https://github.com/PIP-Technical-Team/metapip, https://pip-technical-team.github.io/metapip/
