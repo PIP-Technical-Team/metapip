@@ -46,14 +46,43 @@ th { color: var(--pip-ink); }
 .pip-card img { float: right; width: 47px; height: auto; margin-left: .5rem; }
 .pip-card h3 { margin: 0 0 .35rem; font-size: 1.16rem; }
 .pip-card p { margin: 0; font-size: .93rem; }
-.pip-hub { display: grid; grid-template-columns: 1.2fr .8fr; align-items: center; gap: 1rem; }
+/* pkgdown still reserves a column for the disabled homepage sidebar. */
+.template-home > .row > #main { width: 100%; max-width: 100%; }
+.template-home > .row > aside:empty { display: none; }
+.template-home #main > p { max-width: 72ch; }
+
+.pip-hub {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
+}
 .pip-hub .logo { display: none; }
-.pip-orbit { position: relative; height: clamp(220px, 27vw, 360px); }
-.pip-orbit::before { content: ""; position: absolute; inset: 8%; border: 1px solid #b4d2ca; border-radius: 50%; }
-.pip-orbit img { position: absolute; left: var(--x); top: var(--y); width: var(--w); transform: translate(-50%, -50%); }
-@media (max-width: 700px) {
+.pip-orbit {
+  position: relative;
+  width: min(100%, 22rem);
+  aspect-ratio: 1;
+  justify-self: center;
+}
+.pip-orbit::before {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1px solid #9ebfb7;
+  border-radius: 50%;
+}
+.pip-orbit img {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+@media (max-width: 767.98px) {
   .pip-hub { grid-template-columns: 1fr; }
-  .pip-orbit { width: min(100%, 360px); margin: auto; }
+  .pip-orbit { width: min(100%, 16rem); }
   .pip-hero .logo { width: 65px; margin-left: .65rem; }
 }
 

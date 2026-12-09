@@ -5,7 +5,7 @@ Poverty and Inequality Platform
 Set up the PIP packages with **metapip**, then find the tools for
 preparing surveys, estimating indicators and serving results.
 
-[Install metapip](#installation)[Browse packages](#packages)
+[Install metapip](#installation) [Browse packages](#packages)
 
 ![](hex/metapip.svg)![](hex/pipdata.svg)![](hex/pipaux.svg)![](hex/pipload.svg)![](hex/pipapi.svg)![](hex/wbpip.svg)![](hex/pipster.svg)![](hex/pipfaker.svg)![](hex/pipfun.svg)![](hex/pipsystem.svg)
 
@@ -144,16 +144,16 @@ schedule. Package guides and references remain on their package sites.
 
 | Site | Docs built (UTC) |
 |----|----|
-| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-09 20:50 |
-| [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 15:28 |
-| [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 15:28 |
-| [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 15:27 |
-| [wbpip](https://pip-technical-team.github.io/wbpip/) | 2026-12-09 15:31 |
-| [pipster](https://pip-technical-team.github.io/pipster/) | 2026-12-09 15:28 |
-| [pipapi](https://pip-technical-team.github.io/pipapi/) | 2026-12-09 15:27 |
-| [pipfun](https://pip-technical-team.github.io/pipfun/) | 2026-12-09 15:29 |
+| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-09 21:53 |
+| [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 20:50 |
+| [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 20:51 |
+| [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 20:50 |
+| [wbpip](https://pip-technical-team.github.io/wbpip/) | 2026-12-09 20:49 |
+| [pipster](https://pip-technical-team.github.io/pipster/) | 2026-12-09 20:50 |
+| [pipapi](https://pip-technical-team.github.io/pipapi/) | 2026-12-09 20:50 |
+| [pipfun](https://pip-technical-team.github.io/pipfun/) | 2026-12-09 20:50 |
 | [pipsystem](https://pip-technical-team.github.io/pipsystem/) | 2026-12-09 15:26 |
-| [pipfaker (in progress)](https://pip-technical-team.github.io/pipfaker/) | 2026-12-09 15:28 |
+| [pipfaker (in progress)](https://pip-technical-team.github.io/pipfaker/) | 2026-12-09 20:51 |
 
 # Package index
 
