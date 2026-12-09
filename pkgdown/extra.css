@@ -47,7 +47,7 @@ th { color: var(--pip-ink); }
 .pip-card h3 { margin: 0 0 .35rem; font-size: 1.16rem; }
 .pip-card p { margin: 0; font-size: .93rem; }
 /* pkgdown still reserves a column for the disabled homepage sidebar. */
-.template-home > .row > #main { width: 100%; }
+.template-home > .row > #main { width: 100%; max-width: 100%; }
 .template-home > .row > aside:empty { display: none; }
 .template-home #main > p { max-width: 72ch; }
 
