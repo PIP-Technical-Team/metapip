@@ -15,67 +15,60 @@ team lockfile lets colleagues install the same commits.
 
 ## Packages
 
-### Data pipeline
+- ![](hex/pipaux.svg)
+  Data pipeline
 
-![](hex/pipaux.svg)
+  ### [pipaux](https://pip-technical-team.github.io/pipaux/)
 
-### [pipaux](https://pip-technical-team.github.io/pipaux/)
+  Manage auxiliary data by release.
+- ![](hex/pipdata.svg)
+  Data pipeline
 
-Manage auxiliary data by release.
+  ### [pipdata](https://pip-technical-team.github.io/pipdata/)
 
-![](hex/pipdata.svg)
+  Prepare survey data for PIP.
+- ![](hex/pipload.svg)
+  Data pipeline
 
-### [pipdata](https://pip-technical-team.github.io/pipdata/)
+  ### [pipload](https://pip-technical-team.github.io/pipload/)
 
-Prepare survey data for PIP.
+  Find and load PIP data in R.
+- ![](hex/pipfun.svg)
+  Data pipeline
 
-![](hex/pipload.svg)
+  ### [pipfun](https://pip-technical-team.github.io/pipfun/)
 
-### [pipload](https://pip-technical-team.github.io/pipload/)
+  Use the shared PIP workflow tools.
+- ![](hex/wbpip.svg)
+  Estimation
 
-Find and load PIP data in R.
+  ### [wbpip](https://pip-technical-team.github.io/wbpip/)
 
-![](hex/pipfun.svg)
+  Poverty and inequality methods in R.
+- ![](hex/pipster.svg)
+  Estimation
 
-### [pipfun](https://pip-technical-team.github.io/pipfun/)
+  ### [pipster](https://pip-technical-team.github.io/pipster/)
 
-Use the shared PIP workflow tools.
+  Estimate indicators from grouped data.
+- ![](hex/pipapi.svg)
+  Serving
 
-### Estimation
+  ### [pipapi](https://pip-technical-team.github.io/pipapi/)
 
-![](hex/wbpip.svg)
+  Work with the computations behind the PIP API.
+- ![](hex/pipfaker.svg)
+  Testing
 
-### [wbpip](https://pip-technical-team.github.io/wbpip/)
+  ### [pipfaker](https://pip-technical-team.github.io/pipfaker/)
 
-Poverty and inequality methods in R.
+  **In progress.** Synthetic fixtures for isolated testing.
+- ![](hex/pipsystem.svg)
+  Project coordination
 
-![](hex/pipster.svg)
+  ### [pipsystem](https://pip-technical-team.github.io/pipsystem/)
 
-### [pipster](https://pip-technical-team.github.io/pipster/)
-
-Estimate indicators from grouped data.
-
-### Serving and testing
-
-![](hex/pipapi.svg)
-
-### [pipapi](https://pip-technical-team.github.io/pipapi/)
-
-Work with the computations behind the PIP API.
-
-![](hex/pipfaker.svg)
-
-### [pipfaker](https://pip-technical-team.github.io/pipfaker/)
-
-In progress. Synthetic fixtures for isolated testing.
-
-### Project coordination
-
-![](hex/pipsystem.svg)
-
-### [pipsystem](https://pip-technical-team.github.io/pipsystem/)
-
-Understand and coordinate the PIP pipeline.
+  Understand and coordinate the PIP pipeline.
 
 ## Installation
 
@@ -144,7 +137,7 @@ schedule. Package guides and references remain on their package sites.
 
 | Site | Docs built (UTC) |
 |----|----|
-| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-09 21:53 |
+| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-09 22:11 |
 | [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 20:50 |
 | [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 20:51 |
 | [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 20:50 |
