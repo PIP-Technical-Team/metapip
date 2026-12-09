@@ -1,5 +1,7 @@
 # metapip (development version)
 
+* The documentation homepage has a full-width hero and a circular package diagram.
+
 * Updated package credit and standardized the MIT license files.
 
 - Added a linked ecosystem map and a catalog of published documentation. The setup guide skips experimental pipfaker.

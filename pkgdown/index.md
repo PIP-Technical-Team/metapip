@@ -1,4 +1,26 @@
-<div class="pip-hero pip-hub"><div><p class="pip-kicker">Poverty and Inequality Platform</p><h1>The PIP R ecosystem</h1><p class="pip-intro">Set up the PIP packages with <strong>metapip</strong>, then find the tools for preparing surveys, estimating indicators and serving results.</p><div class="pip-actions"><a href="#installation">Install metapip</a><a href="#packages">Browse packages</a></div></div><div class="pip-orbit" aria-hidden="true"><img src="hex/metapip.svg" style="--x:50%;--y:50%;--w:36%" alt=""><img src="hex/pipdata.svg" style="--x:50%;--y:8%;--w:15%" alt=""><img src="hex/pipaux.svg" style="--x:76%;--y:18%;--w:14%" alt=""><img src="hex/pipload.svg" style="--x:91%;--y:43%;--w:14%" alt=""><img src="hex/pipapi.svg" style="--x:86%;--y:72%;--w:14%" alt=""><img src="hex/wbpip.svg" style="--x:66%;--y:90%;--w:15%" alt=""><img src="hex/pipster.svg" style="--x:33%;--y:90%;--w:14%" alt=""><img src="hex/pipfaker.svg" style="--x:13%;--y:72%;--w:14%" alt=""><img src="hex/pipfun.svg" style="--x:9%;--y:43%;--w:14%" alt=""><img src="hex/pipsystem.svg" style="--x:25%;--y:18%;--w:14%" alt=""></div></div>
+<div class="pip-hero pip-hub">
+<div>
+<p class="pip-kicker">Poverty and Inequality Platform</p>
+<h1>The PIP R ecosystem</h1>
+<p class="pip-intro">Set up the PIP packages with <strong>metapip</strong>, then find the tools for preparing surveys, estimating indicators and serving results.</p>
+<div class="pip-actions">
+<a href="#installation">Install metapip</a>
+<a href="#packages">Browse packages</a>
+</div>
+</div>
+<div class="pip-orbit" aria-hidden="true">
+<img src="hex/metapip.svg" style="--x: 50%; --y: 50%; --w: 33%" alt="">
+<img src="hex/pipdata.svg" style="--x: 50%; --y: 12%; --w: 14%" alt="">
+<img src="hex/pipaux.svg" style="--x: 74.43%; --y: 20.89%; --w: 14%" alt="">
+<img src="hex/pipload.svg" style="--x: 87.42%; --y: 43.4%; --w: 14%" alt="">
+<img src="hex/pipapi.svg" style="--x: 82.91%; --y: 69%; --w: 14%" alt="">
+<img src="hex/wbpip.svg" style="--x: 63%; --y: 85.71%; --w: 14%" alt="">
+<img src="hex/pipster.svg" style="--x: 37%; --y: 85.71%; --w: 14%" alt="">
+<img src="hex/pipfaker.svg" style="--x: 17.09%; --y: 69%; --w: 14%" alt="">
+<img src="hex/pipfun.svg" style="--x: 12.58%; --y: 43.4%; --w: 14%" alt="">
+<img src="hex/pipsystem.svg" style="--x: 25.57%; --y: 20.89%; --w: 14%" alt="">
+</div>
+</div>
 
 Use the package directory to choose a tool for your task. Use metapip to set up the R environment and record the versions your project uses. A team lockfile lets colleagues install the same commits.
 
