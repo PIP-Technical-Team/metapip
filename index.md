@@ -137,7 +137,7 @@ schedule. Package guides and references remain on their package sites.
 
 | Site | Docs built (UTC) |
 |----|----|
-| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-11 23:45 |
+| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-12 14:56 |
 | [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 20:50 |
 | [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 20:51 |
 | [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 20:50 |
