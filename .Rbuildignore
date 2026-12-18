@@ -10,3 +10,5 @@
 ^doc$
 ^Meta$
 ^\.cg-docs$
+^AGENTS\.md$
+^CLAUDE\.md$
