@@ -137,16 +137,16 @@ schedule. Package guides and references remain on their package sites.
 
 | Site | Docs built (UTC) |
 |----|----|
-| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-18 12:58 |
+| [metapip](https://pip-technical-team.github.io/metapip/) | 2026-12-18 13:00 |
 | [pipaux](https://pip-technical-team.github.io/pipaux/) | 2026-12-09 20:50 |
-| [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-09 20:51 |
+| [pipdata](https://pip-technical-team.github.io/pipdata/) | 2026-12-18 12:59 |
 | [pipload](https://pip-technical-team.github.io/pipload/) | 2026-12-09 20:50 |
-| [wbpip](https://pip-technical-team.github.io/wbpip/) | 2026-12-09 20:49 |
+| [wbpip](https://pip-technical-team.github.io/wbpip/) | 2026-12-18 12:59 |
 | [pipster](https://pip-technical-team.github.io/pipster/) | 2026-12-09 20:50 |
-| [pipapi](https://pip-technical-team.github.io/pipapi/) | 2026-12-09 20:50 |
+| [pipapi](https://pip-technical-team.github.io/pipapi/) | 2026-12-18 12:59 |
 | [pipfun](https://pip-technical-team.github.io/pipfun/) | 2026-12-09 20:50 |
 | [pipsystem](https://pip-technical-team.github.io/pipsystem/) | 2026-12-09 15:26 |
-| [pipfaker (in progress)](https://pip-technical-team.github.io/pipfaker/) | 2026-12-09 20:51 |
+| [pipfaker (in progress)](https://pip-technical-team.github.io/pipfaker/) | 2026-12-18 13:00 |
 
 # Package index
 
